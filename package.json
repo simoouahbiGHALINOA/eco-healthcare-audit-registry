@@ -1,5 +1,5 @@
 {
-  "name": "eco-healthcare-audit-registry",
+  "name": "@eco/healthcare-audit-registry",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
